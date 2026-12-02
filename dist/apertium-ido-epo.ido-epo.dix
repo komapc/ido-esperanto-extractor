@@ -9904,6 +9904,10 @@
     <e><p><l>Bolet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Boleta<s n="adj"/></r></p></e>
     <e><p><l>Bolet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Boleta<s n="adj"/></r></p></e>
     <e><p><l>Bolet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Boletaro<s n="n"/></r></p></e>
+    <e><p><l>bolet<s n="n"/></l><r>boleto<s n="n"/></r></p></e>
+    <e><p><l>bolet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
+    <e><p><l>bolet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
+    <e><p><l>bolet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>boletaro<s n="n"/></r></p></e>
     <e r="LR"><p><l>boliant<s n="adj"/></l><r>bolanta<s n="adj"/></r></p></e>
     <e r="LR"><p><l>boliant<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>bolanteco<s n="n"/></r></p></e>
     <e><p><l>boli<s n="vblex"/></l><r>boli<s n="vblex"/></r></p></e>
@@ -11800,8 +11804,8 @@
     <e><p><l>centurion<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>centestra<s n="adj"/></r></p></e>
     <e><p><l>centurion<s n="n"/><s n="der_aro"/><s n="n"/></l><r>centestraro<s n="n"/></r></p></e>
     <e><p><l>cep<s n="n"/></l><r>boleto<s n="n"/></r></p></e>
-    <e r="LR"><p><l>cep<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
-    <e r="LR"><p><l>cep<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
+    <e><p><l>cep<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
+    <e><p><l>cep<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
     <e><p><l>cep<s n="n"/><s n="der_aro"/><s n="n"/></l><r>boletaro<s n="n"/></r></p></e>
     <e><p><l>Ceptr<s n="n"/></l><r>Sceptro<s n="n"/></r></p></e>
     <e><p><l>Ceptr<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Sceptra<s n="adj"/></r></p></e>
@@ -15658,10 +15662,6 @@
     <e r="LR"><p><l>dextran<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>dekstrula<s n="adj"/></r></p></e>
     <e r="LR"><p><l>dextran<s n="n"/><s n="der_aro"/><s n="n"/></l><r>dekstrularo<s n="n"/></r></p></e>
     <e><p><l>dextr<s n="adv"/></l><r>dekstre<s n="adv"/></r></p></e>
-    <e><p><l>dextrin<s n="n"/></l><r>dekstrino<s n="n"/></r></p></e>
-    <e><p><l>dextrin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>dekstrina<s n="adj"/></r></p></e>
-    <e><p><l>dextrin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>dekstrina<s n="adj"/></r></p></e>
-    <e><p><l>dextrin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>dekstrinaro<s n="n"/></r></p></e>
     <e><p><l>Deza<s n="np"/></l><r>Deza<s n="np"/><s n="loc"/></r></p></e>
     <e><p><l>dezert<s n="adj"/></l><r>dezerta<s n="adj"/></r></p></e>
     <e><p><l>dezert<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>dezerteco<s n="n"/></r></p></e>
@@ -21584,6 +21584,10 @@
     <e><p><l>Espinet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Klaviceneta<s n="adj"/></r></p></e>
     <e><p><l>Espinet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Klaviceneta<s n="adj"/></r></p></e>
     <e><p><l>Espinet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Klavicenetaro<s n="n"/></r></p></e>
+    <e><p><l>espinet<s n="n"/></l><r>klaviceneto<s n="n"/></r></p></e>
+    <e><p><l>espinet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>klaviceneta<s n="adj"/></r></p></e>
+    <e><p><l>espinet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>klaviceneta<s n="adj"/></r></p></e>
+    <e><p><l>espinet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>klavicenetaro<s n="n"/></r></p></e>
     <e><p><l>Esplanad<s n="n"/></l><r>Esplanado<s n="n"/></r></p></e>
     <e><p><l>Esplanad<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Esplanada<s n="adj"/></r></p></e>
     <e><p><l>Esplanad<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Esplanada<s n="adj"/></r></p></e>
@@ -36789,6 +36793,10 @@
     <e><p><l>Jinet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>genota<s n="adj"/></r></p></e>
     <e><p><l>Jinet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>genota<s n="adj"/></r></p></e>
     <e><p><l>Jinet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>genotaro<s n="n"/></r></p></e>
+    <e><p><l>jinet<s n="n"/></l><r>genoto<s n="n"/></r></p></e>
+    <e><p><l>jinet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>genota<s n="adj"/></r></p></e>
+    <e><p><l>jinet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>genota<s n="adj"/></r></p></e>
+    <e><p><l>jinet<s n="n"/><s n="der_aro"/><s n="n"/></l><r>genotaro<s n="n"/></r></p></e>
     <e><p><l>Jinjer<s n="n"/></l><r>Zingibro<s n="n"/></r></p></e>
     <e><p><l>Jinjer<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Zingibra<s n="adj"/></r></p></e>
     <e><p><l>Jinjer<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Zingibra<s n="adj"/></r></p></e>
@@ -52896,10 +52904,6 @@
     <e><p><l>meteorologi<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>meteologia<s n="adj"/></r></p></e>
     <e><p><l>meteorologi<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>meteologia<s n="adj"/></r></p></e>
     <e><p><l>meteorologi<s n="n"/><s n="der_aro"/><s n="n"/></l><r>meteologiaro<s n="n"/></r></p></e>
-    <e><p><l>metil<s n="n"/></l><r>portilo<s n="n"/></r></p></e>
-    <e><p><l>metil<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>portila<s n="adj"/></r></p></e>
-    <e><p><l>metil<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>portila<s n="adj"/></r></p></e>
-    <e><p><l>metil<s n="n"/><s n="der_aro"/><s n="n"/></l><r>portilaro<s n="n"/></r></p></e>
     <e><p><l>metit<s n="adj"/></l><r>vestita<s n="adj"/></r></p></e>
     <e><p><l>metit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>vestiteco<s n="n"/></r></p></e>
     <e r="LR"><p><l>metodal<s n="adj"/></l><r>metoda<s n="adj"/></r></p></e>
@@ -65268,6 +65272,10 @@
     <e r="LR"><p><l>postulat<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>postulateco<s n="n"/></r></p></e>
     <e><p><l>postulem<s n="adj"/></l><r>postulema<s n="adj"/></r></p></e>
     <e><p><l>postulem<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>postulemeco<s n="n"/></r></p></e>
+    <e><p><l>postul<s n="n"/></l><r>postulo<s n="n"/></r></p></e>
+    <e><p><l>postul<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>postula<s n="adj"/></r></p></e>
+    <e><p><l>postul<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>postula<s n="adj"/></r></p></e>
+    <e><p><l>postul<s n="n"/><s n="der_aro"/><s n="n"/></l><r>postularo<s n="n"/></r></p></e>
     <e><p><l>postum<s n="adj"/></l><r>postmorta<s n="adj"/></r></p></e>
     <e><p><l>postum<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>postmorteco<s n="n"/></r></p></e>
     <e r="LR"><p><l>postum<s n="adv"/></l><r>postmorte<s n="adv"/></r></p></e>
@@ -67511,8 +67519,8 @@
     <e r="LR"><p><l>proximes<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>proksimeca<s n="adj"/></r></p></e>
     <e r="LR"><p><l>proximes<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>proksimeca<s n="adj"/></r></p></e>
     <e r="LR"><p><l>proximes<s n="n"/><s n="der_aro"/><s n="n"/></l><r>proksimecaro<s n="n"/></r></p></e>
-    <e><p><l>proz<s n="adj"/></l><r>pra<s n="adj"/></r></p></e>
-    <e><p><l>proz<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>preco<s n="n"/></r></p></e>
+    <e><p><l>proz<s n="adj"/></l><r>proza<s n="adj"/></r></p></e>
+    <e><p><l>proz<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>prozeco<s n="n"/></r></p></e>
     <e r="LR"><p><l>prozal<s n="adj"/></l><r>proza<s n="adj"/></r></p></e>
     <e r="LR"><p><l>prozal<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>prozeco<s n="n"/></r></p></e>
     <e><p><l>prozelitism<s n="n"/></l><r>prozelitismo<s n="n"/></r></p></e>
@@ -73185,10 +73193,10 @@
     <e><p><l>Rul-dom<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Ruldoma<s n="adj"/></r></p></e>
     <e><p><l>Rul-dom<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Ruldoma<s n="adj"/></r></p></e>
     <e><p><l>Rul-dom<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Ruldomaro<s n="n"/></r></p></e>
-    <e r="LR"><p><l>rulad<s n="n"/></l><r>ruliĝado<s n="n"/></r></p></e>
-    <e r="LR"><p><l>rulad<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>ruliĝada<s n="adj"/></r></p></e>
-    <e r="LR"><p><l>rulad<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>ruliĝada<s n="adj"/></r></p></e>
-    <e r="LR"><p><l>rulad<s n="n"/><s n="der_aro"/><s n="n"/></l><r>ruliĝadaro<s n="n"/></r></p></e>
+    <e r="LR"><p><l>rulad<s n="n"/></l><r>rulado<s n="n"/></r></p></e>
+    <e r="LR"><p><l>rulad<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>rulada<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>rulad<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>rulada<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>rulad<s n="n"/><s n="der_aro"/><s n="n"/></l><r>ruladaro<s n="n"/></r></p></e>
     <e><p><l>rul<s n="vblex"/></l><r>ruli<s n="vblex"/></r></p></e>
     <e><p><l>rul<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>rulanto<s n="n"/></r></p></e>
     <e><p><l>rul<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>rulado<s n="n"/></r></p></e>
@@ -82476,7 +82484,6 @@
     <e><p><l>telur<s n="n"/><s n="der_aro"/><s n="n"/></l><r>teluraro<s n="n"/></r></p></e>
     <e><p><l>temerar<s n="adj"/></l><r>temerara<s n="adj"/></r></p></e>
     <e><p><l>temerar<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>temerareco<s n="n"/></r></p></e>
-    <e><p><l>tem<s n="vblex"/></l><r>temis<s n="vblex"/></r></p></e>
     <e><p><l>tem<s n="n"/></l><r>temo<s n="n"/></r></p></e>
     <e><p><l>tem<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>tema<s n="adj"/></r></p></e>
     <e><p><l>tem<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>tema<s n="adj"/></r></p></e>
@@ -82924,6 +82931,10 @@
     <e r="LR"><p><l>Termin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Termina<s n="adj"/></r></p></e>
     <e r="LR"><p><l>Termin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Termina<s n="adj"/></r></p></e>
     <e><p><l>Termin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Terminaro<s n="n"/></r></p></e>
+    <e><p><l>termin<s n="n"/></l><r>termino<s n="n"/></r></p></e>
+    <e r="LR"><p><l>termin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>termina<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>termin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>termina<s n="adj"/></r></p></e>
+    <e><p><l>termin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>terminaro<s n="n"/></r></p></e>
     <e><p><l>Termit<s n="n"/></l><r>Termito<s n="n"/></r></p></e>
     <e><p><l>Termit<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Termita<s n="adj"/></r></p></e>
     <e><p><l>Termit<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Termita<s n="adj"/></r></p></e>
@@ -84309,6 +84320,10 @@
     <e><p><l>Tres<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Plektaĵa<s n="adj"/></r></p></e>
     <e><p><l>Tres<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Plektaĵa<s n="adj"/></r></p></e>
     <e><p><l>Tres<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Plektaĵaro<s n="n"/></r></p></e>
+    <e><p><l>tres<s n="n"/></l><r>plektaĵo<s n="n"/></r></p></e>
+    <e><p><l>tres<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>plektaĵa<s n="adj"/></r></p></e>
+    <e><p><l>tres<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>plektaĵa<s n="adj"/></r></p></e>
+    <e><p><l>tres<s n="n"/><s n="der_aro"/><s n="n"/></l><r>plektaĵaro<s n="n"/></r></p></e>
     <e><p><l>trest<s n="n"/></l><r>stablo<s n="n"/></r></p></e>
     <e><p><l>trest<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>stabla<s n="adj"/></r></p></e>
     <e><p><l>trest<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>stabla<s n="adj"/></r></p></e>
@@ -86687,6 +86702,10 @@
     <e><p><l>Velin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Velena<s n="adj"/></r></p></e>
     <e><p><l>Velin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Velena<s n="adj"/></r></p></e>
     <e><p><l>Velin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Velenaro<s n="n"/></r></p></e>
+    <e><p><l>velin<s n="n"/></l><r>veleno<s n="n"/></r></p></e>
+    <e><p><l>velin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>velena<s n="adj"/></r></p></e>
+    <e><p><l>velin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>velena<s n="adj"/></r></p></e>
+    <e><p><l>velin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>velenaro<s n="n"/></r></p></e>
     <e><p><l>velk<s n="vblex"/></l><r>velki<s n="vblex"/></r></p></e>
     <e><p><l>velk<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>velkanto<s n="n"/></r></p></e>
     <e><p><l>velk<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>velkado<s n="n"/></r></p></e>
@@ -86911,10 +86930,6 @@
     <e><p><l>ventilator<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>ventolila<s n="adj"/></r></p></e>
     <e><p><l>ventilator<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>ventolila<s n="adj"/></r></p></e>
     <e><p><l>ventilator<s n="n"/><s n="der_aro"/><s n="n"/></l><r>ventolilaro<s n="n"/></r></p></e>
-    <e><p><l>ventil<s n="n"/></l><r>blovilo<s n="n"/></r></p></e>
-    <e><p><l>ventil<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>blovila<s n="adj"/></r></p></e>
-    <e><p><l>ventil<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>blovila<s n="adj"/></r></p></e>
-    <e><p><l>ventil<s n="n"/><s n="der_aro"/><s n="n"/></l><r>blovilaro<s n="n"/></r></p></e>
     <e><p><l>ventiz<s n="vblex"/></l><r>ventumi<s n="vblex"/></r></p></e>
     <e><p><l>ventiz<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>ventumanto<s n="n"/></r></p></e>
     <e><p><l>ventiz<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>ventumado<s n="n"/></r></p></e>
@@ -89545,7 +89560,6 @@
     <e r="RL"><p><l>centaure<s n="adj"/></l><r>centaŭrea<s n="adj"/></r></p></e>
     <e r="RL"><p><l>centimetr<s n="adj"/></l><r>centimetra<s n="adj"/></r></p></e>
     <e r="RL"><p><l>centim<s n="adj"/></l><r>centima<s n="adj"/></r></p></e>
-    <e r="RL"><p><l>cep<s n="adj"/></l><r>boleta<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Cesi<s n="adj"/></l><r>Cezia<s n="adj"/></r></p></e>
     <e r="RL"><p><l>cesi<s n="adj"/></l><r>cezia<s n="adj"/></r></p></e>
     <e r="RL"><p><l>ces<s n="adj"/></l><r>ĉesa<s n="adj"/></r></p></e>
@@ -90406,8 +90420,6 @@
     <e r="RL"><p><l>prosper<s n="adj"/></l><r>prospera<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Protein<s n="adj"/></l><r>Proteina<s n="adj"/></r></p></e>
     <e r="RL"><p><l>protein<s n="adj"/></l><r>proteina<s n="adj"/></r></p></e>
-    <e r="RL"><p><l>Proz<s n="adj"/></l><r>Proza<s n="adj"/></r></p></e>
-    <e r="RL"><p><l>proz<s n="adj"/></l><r>proza<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Pseudonim<s n="adj"/></l><r>Pseŭdonima<s n="adj"/></r></p></e>
     <e r="RL"><p><l>pseudonim<s n="adj"/></l><r>pseŭdonima<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Pudel<s n="adj"/></l><r>Pudela<s n="adj"/></r></p></e>
@@ -90629,6 +90641,7 @@
     <e r="RL"><p><l>Terakot<s n="adj"/></l><r>Terakota<s n="adj"/></r></p></e>
     <e r="RL"><p><l>terakot<s n="adj"/></l><r>terakota<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Termin<s n="adj"/></l><r>Termina<s n="adj"/></r></p></e>
+    <e r="RL"><p><l>termin<s n="adj"/></l><r>termina<s n="adj"/></r></p></e>
     <e r="RL"><p><l>testament<s n="adj"/></l><r>testamenta<s n="adj"/></r></p></e>
     <e r="RL"><p><l>Tez<s n="adj"/></l><r>Teza<s n="adj"/></r></p></e>
     <e r="RL"><p><l>tez<s n="adj"/></l><r>teza<s n="adj"/></r></p></e>

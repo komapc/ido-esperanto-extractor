@@ -517,7 +517,9 @@ def main(argv):
         # Generates forms like facado→farado from known facar→fari, validated
         # against the io.wiki frequency corpus. Fast (~3s).
         # Must follow prepare_vocabulary: reads work/final_vocabulary.json
-        # (the script's --bidix default) and work/io_wiki_frequency.json.
+        # (the script's --bidix default) and work/io_wiki_frequency.json, and
+        # work/io_wiktionary_processed.json (Morfologio + POS) for the guards
+        # that reject false derivations (termino is termin.o, not term.in.o).
         ("morphological_expansion",
          ["python3", "scripts/build_morphological_expansion.py"],
          "Generate morphological derivations from known bidix pairs",

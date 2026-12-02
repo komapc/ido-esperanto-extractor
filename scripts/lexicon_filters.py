@@ -169,3 +169,26 @@ def fold_inflected_eo_duplicates(candidates: Sequence[Candidate]) -> List[Candid
             if s not in srcs[rkey]:
                 srcs[rkey].append(s)
     return [(term_for[k], srcs[k]) for k in order]
+
+
+# --------------------------------------------------------------------------- #
+# EO finite verb forms as glosses of an Ido verb
+# --------------------------------------------------------------------------- #
+# An Esperanto verb is cited in the infinitive (-i). A single-word -as/-is/-os/-us
+# gloss on an Ido verb is a conjugated corpus token, almost always from
+# bert_embeddings: elektesar -> elektas, nomizar -> nomigis, faligar -> falis.
+# It names the wrong lexeme as often as the right one (nomizesar "be named" ->
+# nomis "named"), so it is dropped, not rewritten to an infinitive no source
+# gave. Multi-word glosses ("esti elektita") are left alone.
+_EO_FINITE_VERB_RE = re.compile(r"^\S+(?:as|is|os|us)$")
+
+
+def is_verb_record(pos, paradigm: str = "") -> bool:
+    """An Ido verb: a verb paradigm, or no paradigm and a verb POS."""
+    paradigm = paradigm or ""
+    return paradigm.endswith("vblex") or (not paradigm and pos == "vblex")
+
+
+def drop_finite_eo_verb_forms(candidates: Sequence[Candidate]) -> List[Candidate]:
+    """Drop EO candidates of an Ido verb that are finite forms (elektas, nomis)."""
+    return [(t, s) for t, s in candidates if not _EO_FINITE_VERB_RE.match(t.casefold())]

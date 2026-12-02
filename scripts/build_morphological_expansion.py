@@ -22,6 +22,18 @@ And to adjective→adverb/quality-noun/person pairs:
 Generated forms are validated against io.wiki's word frequency list (only forms
 that actually appear in Ido texts are kept).
 
+Two guards keep the expansion from inventing a derivation the word does not
+have (see derivation_guard):
+
+  * io.wiktionary's Morfologio line wins. When the page segments the word
+    without a boundary where the derivation puts one (termino is termin.o, not
+    term.in.o, so it is not a female termo), the derived gloss (banejino) is
+    dropped. A gloss identical to the Ido word is kept: that is the shared
+    international word (albino, cirkulo), not a product of the false split.
+  * A word io.wiktionary lists as closed-class (conjunction, preposition,
+    pronoun, determiner) is not a derivation of an open-class root: sive is
+    "either/whether", not an adverb of sivo "sieve" (kribrile).
+
 Output: work/io_eo_morphological.json — unified source format.
 
 Usage:
@@ -157,6 +169,63 @@ def _eo_adj_root(word: str) -> str | None:
     return r
 
 
+# io.wiktionary POS tags of closed-class words (see the closed-class guard).
+_CLOSED_CLASS_POS = frozenset({"cnjcoo", "cnjsub", "pr", "prn", "det", "prep_art"})
+
+
+def morfologio_boundaries(raw: str, lemma: str) -> frozenset[int] | None:
+    """Morpheme boundaries of `lemma` from its io.wiktionary Morfologio text.
+
+    The parser keeps the raw line with whatever followed it on the page
+    ("termin.oKategorio:IoTE"). Returns the character offsets where a morpheme
+    ends (termin.o -> {6}), or None when the text does not spell the lemma
+    (notes, other words, empty), so an unreadable line never blocks anything.
+    """
+    text = re.sub(r"[^a-z.]", "", (raw or "").split("Kategorio")[0].lower())
+    parts = [p for p in text.split(".") if p]
+    if len(parts) < 2 or "".join(parts) != lemma.lower():
+        return None
+    bounds, pos = set(), 0
+    for part in parts[:-1]:
+        pos += len(part)
+        bounds.add(pos)
+    return frozenset(bounds)
+
+
+def load_wiktionary_facts(entries: list[dict]) -> tuple[dict[str, list[frozenset[int]]], set[str]]:
+    """From io_wiktionary_processed entries: every readable segmentation per
+    lemma (homograph pages can carry several) and the closed-class lemmas."""
+    segmentations: dict[str, list[frozenset[int]]] = {}
+    closed: set[str] = set()
+    for e in entries:
+        lemma = (e.get("lemma") or "").lower()
+        if not lemma:
+            continue
+        bounds = morfologio_boundaries((e.get("morphology") or {}).get("raw", ""), lemma)
+        if bounds is not None:
+            segmentations.setdefault(lemma, []).append(bounds)
+        if e.get("pos") in _CLOSED_CLASS_POS:
+            closed.add(lemma)
+    return segmentations, closed
+
+
+def derivation_guard(io_d: str, io_root: str, eo_d: str,
+                     segmentations: dict[str, list[frozenset[int]]],
+                     closed: set[str]) -> str | None:
+    """Why io_root + suffix = io_d is not a real derivation, or None if it may be.
+
+    "closed": io.wiktionary lists io_d as a closed-class word.
+    "segmentation": no Morfologio reading of io_d has a boundary after
+    io_root, unless the gloss is the Ido word itself (see the module docstring).
+    """
+    if io_d in closed:
+        return "closed"
+    segs = segmentations.get(io_d)
+    if segs and all(len(io_root) not in b for b in segs) and eo_d != io_d:
+        return "segmentation"
+    return None
+
+
 def load_wiki_vocab(path: Path) -> set[str]:
     """Return lowercase token set from io_wiki_frequency.json."""
     data = json.loads(path.read_text())
@@ -252,6 +321,8 @@ def main(argv: list[str] | None = None) -> int:
     base = Path(__file__).resolve().parents[1]
     ap.add_argument("--bidix",     type=Path, default=base / "work/final_vocabulary.json")
     ap.add_argument("--wiki-freq", type=Path, default=base / "work/io_wiki_frequency.json")
+    ap.add_argument("--wiktionary", type=Path, default=base / "work/io_wiktionary_processed.json",
+                    help="io.wiktionary entries: Morfologio lines and POS for the derivation guards")
     ap.add_argument("--out",       type=Path, default=base / "work/io_eo_morphological.json")
     ap.add_argument("--dry-run",   action="store_true")
     ap.add_argument("-v", "--verbose", action="count", default=0)
@@ -277,6 +348,23 @@ def main(argv: list[str] | None = None) -> int:
     wiki_vocab = load_wiki_vocab(args.wiki_freq)
     logger.info("  %d wiki tokens", len(wiki_vocab))
 
+    if args.wiktionary.exists():
+        logger.info("Loading io.wiktionary Morfologio/POS: %s", args.wiktionary)
+        segmentations, closed = load_wiktionary_facts(
+            json.loads(args.wiktionary.read_text()).get("entries", []))
+        logger.info("  %d segmented lemmas, %d closed-class lemmas", len(segmentations), len(closed))
+    else:
+        logger.warning("%s not found: derivation guards off", args.wiktionary)
+        segmentations, closed = {}, set()
+    guarded: dict[str, int] = {"closed": 0, "segmentation": 0}
+
+    def rejected(io_d: str, io_r: str, eo_d: str, src_pair: str) -> bool:
+        reason = derivation_guard(io_d, io_r, eo_d, segmentations, closed)
+        if reason:
+            guarded[reason] += 1
+            logger.debug("  guard %-12s %s -> %s (from %s)", reason, io_d, eo_d, src_pair)
+        return reason is not None
+
     # Accumulate: io_lemma -> {eo_term -> source_pair}
     # (multiple source pairs may yield the same derived pair — keep first)
     by_io: dict[str, dict[str, tuple[str, str]]] = {}  # io_lm -> {eo_term: (pos, source_pair)}
@@ -301,6 +389,8 @@ def main(argv: list[str] | None = None) -> int:
                 verb_skipped_vocab += 1
                 continue
             src = f"{io_v}→{eo_v}"
+            if rejected(io_d, io_r, eo_d, src):
+                continue
             if io_d not in by_io:
                 by_io[io_d] = {}
             if eo_d not in by_io[io_d]:
@@ -330,6 +420,8 @@ def main(argv: list[str] | None = None) -> int:
                 noun_skipped_vocab += 1
                 continue
             src = f"{io_n}→{eo_n}"
+            if rejected(io_d, io_r, eo_d, src):
+                continue
             if io_d not in by_io:
                 by_io[io_d] = {}
             if eo_d not in by_io[io_d]:
@@ -359,6 +451,8 @@ def main(argv: list[str] | None = None) -> int:
                 adj_skipped_vocab += 1
                 continue
             src = f"{io_a}→{eo_a}"
+            if rejected(io_d, io_r, eo_d, src):
+                continue
             if io_d not in by_io:
                 by_io[io_d] = {}
             if eo_d not in by_io[io_d]:
@@ -389,6 +483,8 @@ def main(argv: list[str] | None = None) -> int:
             "provenance": [{"source": SOURCE_TAG, "page": src}],
         })
 
+    logger.info("Derivation guards dropped: %d closed-class, %d contradicted by Morfologio",
+                guarded["closed"], guarded["segmentation"])
     total = verb_kept + noun_kept + adj_kept
     logger.info("Total new entries: %d (verb: %d, noun: %d, adj: %d)", total, verb_kept, noun_kept, adj_kept)
 
