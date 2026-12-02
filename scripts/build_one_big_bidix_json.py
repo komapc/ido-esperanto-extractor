@@ -38,7 +38,8 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 from _common import read_json, write_json, configure_logging
 from prepare_vocabulary import infer_paradigm as _infer_paradigm, _SHORT_POS
 from lexicon_filters import (
-    is_junk_lemma, is_junk_verb, dedupe_eo_candidates, fold_inflected_eo_duplicates)
+    is_junk_lemma, is_junk_verb, dedupe_eo_candidates, fold_inflected_eo_duplicates,
+    is_verb_record, drop_finite_eo_verb_forms)
 import re
 
 
@@ -479,6 +480,20 @@ def build_big_bidix(entries_paths: List[Path]) -> List[Dict[str, Any]]:
                     rec['lemma'],
                     [(t, sorted(s)) for t, s in rec['_eo_terms'].items()]))
         }
+        # An Ido verb's gloss must be an EO infinitive (or a phrase): drop
+        # conjugated forms like elektas/nomis. See lexicon_filters.
+        if is_verb_record(rec.get('pos'), (rec.get('morphology') or {}).get('paradigm')):
+            kept = drop_finite_eo_verb_forms(list(rec['_eo_terms'].items()))
+            # A record that only BERT tokens created (franciscus -> francis)
+            # goes entirely, as with the feminine-shadow guard below: kept
+            # empty, it would reach the monodix as an untranslated verb. BERT
+            # rows carry no entry provenance, so "only BERT" means every term
+            # is BERT-sourced and no other source attests the lemma.
+            if (rec['_eo_terms'] and not kept
+                    and not any(srcs - _BERT_SOURCES for srcs in rec['_eo_terms'].values())
+                    and not (rec['_all_sources'] - _BERT_SOURCES)):
+                continue
+            rec['_eo_terms'] = dict(kept)
         # Wiktionary wins: if any translation comes from a non-BERT source, drop BERT-only translations.
         has_wikt = any(srcs - _BERT_SOURCES for srcs in rec['_eo_terms'].values())
         # Feminine-shadow guard: when this entry is `lemma<n>` with paradigm
