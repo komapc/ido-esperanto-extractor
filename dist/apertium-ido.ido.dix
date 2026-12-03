@@ -29440,6 +29440,7 @@
     <e lm="Fuentes de Magañana"><i>Fuentes de Magañan</i><par n="a__adj"/></e>
     <e lm="fuero"><i>fuer</i><par n="o__n"/></e>
     <e lm="fuga"><i>fug</i><par n="a__adj"/></e>
+    <e lm="fuganto"><i>fugant</i><par n="o__n"/></e>
     <e lm="fugar"><i>fug</i><par n="ar__vblex"/></e>
     <e lm="fugaso"><i>fugas</i><par n="o__n"/></e>
     <e lm="fuge"><i>fug</i><par n="e__adv"/></e>
@@ -29598,6 +29599,7 @@
     <e lm="furetagar"><i>furetag</i><par n="ar__vblex"/></e>
     <e lm="fureto"><i>furet</i><par n="o__n"/></e>
     <e lm="furetumar"><i>furetum</i><par n="ar__vblex"/></e>
+    <e lm="furgoneto"><i>furgonet</i><par n="o__n"/></e>
     <e lm="furgono"><i>furgon</i><par n="o__n"/></e>
     <e lm="furia"><i>furi</i><par n="a__adj"/></e>
     <e lm="furiar"><i>furi</i><par n="ar__vblex"/></e>
@@ -59973,13 +59975,11 @@
     <e lm="nomino"><i>nomin</i><par n="o__n"/></e>
     <e lm="nomio"><i>nomi</i><par n="o__n"/></e>
     <e lm="nomita"><i>nomit</i><par n="a__adj"/></e>
-    <e lm="nomizado"><i>nomizad</i><par n="o__n"/></e>
-    <e lm="nomizanta"><i>nomizant</i><par n="a__adj"/></e>
     <e lm="nomizar"><i>nomiz</i><par n="ar__vblex"/></e>
     <e lm="nomizesar"><i>nomizes</i><par n="ar__vblex"/></e>
     <e lm="nomizisto"><i>nomizist</i><par n="o__n"/></e>
-    <e lm="nomizita"><i>nomizit</i><par n="a__adj"/></e>
     <e lm="nomizitaa"><i>nomizita</i><par n="a__adj"/></e>
+    <e lm="nomizite"><i>nomizit</i><par n="e__adv"/></e>
     <e lm="nomiziva"><i>nomiziv</i><par n="a__adj"/></e>
     <e lm="nomizo"><i>nomiz</i><par n="o__n"/></e>
     <e lm="nomizuro"><i>nomizur</i><par n="o__n"/></e>
@@ -60135,6 +60135,7 @@
     <e lm="Normala modelo"><i>Normala model</i><par n="o__n"/></e>
     <e lm="normale"><i>normal</i><par n="e__adv"/></e>
     <e lm="normaligar"><i>normalig</i><par n="ar__vblex"/></e>
+    <e lm="normaligita"><i>normaligit</i><par n="a__adj"/></e>
     <e lm="normaligo"><i>normalig</i><par n="o__n"/></e>
     <e lm="normalo"><i>normal</i><par n="o__n"/></e>
     <e lm="Norman"><i>Norman</i><par n="o__n"/></e>
@@ -65290,6 +65291,7 @@
     <e lm="Personala komputero di hem-cinemo"><i>Personala komputero di hem-cinem</i><par n="o__n"/></e>
     <e lm="personalajo"><i>personalaj</i><par n="o__n"/></e>
     <e lm="personale"><i>personal</i><par n="e__adv"/></e>
+    <e lm="personaligo"><i>personalig</i><par n="o__n"/></e>
     <e lm="personalizar"><i>personaliz</i><par n="ar__vblex"/></e>
     <e lm="personaro"><i>personaro</i><par n="ar__vblex"/></e>
     <e lm="persone"><i>person</i><par n="e__adv"/></e>
@@ -91162,7 +91164,6 @@
     <e lm="nelegala" r="LR"><i>nelegal</i><par n="short__adj"/></e>
     <e lm="nivela" r="LR"><i>nivel</i><par n="short__adj"/></e>
     <e lm="noktala" r="LR"><i>noktal</i><par n="short__adj"/></e>
-    <e lm="nomizita" r="LR"><i>nomizit</i><par n="short__adj"/></e>
     <e lm="nordesta" r="LR"><i>nordest</i><par n="short__adj"/></e>
     <e lm="nordwesta" r="LR"><i>nordwest</i><par n="short__adj"/></e>
     <e lm="nordwestala" r="LR"><i>nordwestal</i><par n="short__adj"/></e>

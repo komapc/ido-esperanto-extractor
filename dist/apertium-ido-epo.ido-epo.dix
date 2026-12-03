@@ -15662,6 +15662,10 @@
     <e r="LR"><p><l>dextran<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>dekstrula<s n="adj"/></r></p></e>
     <e r="LR"><p><l>dextran<s n="n"/><s n="der_aro"/><s n="n"/></l><r>dekstrularo<s n="n"/></r></p></e>
     <e><p><l>dextr<s n="adv"/></l><r>dekstre<s n="adv"/></r></p></e>
+    <e><p><l>dextrin<s n="n"/></l><r>dekstrino<s n="n"/></r></p></e>
+    <e><p><l>dextrin<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>dekstrina<s n="adj"/></r></p></e>
+    <e><p><l>dextrin<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>dekstrina<s n="adj"/></r></p></e>
+    <e><p><l>dextrin<s n="n"/><s n="der_aro"/><s n="n"/></l><r>dekstrinaro<s n="n"/></r></p></e>
     <e><p><l>Deza<s n="np"/></l><r>Deza<s n="np"/><s n="loc"/></r></p></e>
     <e><p><l>dezert<s n="adj"/></l><r>dezerta<s n="adj"/></r></p></e>
     <e><p><l>dezert<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>dezerteco<s n="n"/></r></p></e>
@@ -16607,6 +16611,10 @@
     <e><p><l>Disc<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Diskoa<s n="adj"/></r></p></e>
     <e><p><l>Disc<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Diskoa<s n="adj"/></r></p></e>
     <e><p><l>Disc<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Diskoaro<s n="n"/></r></p></e>
+    <e><p><l>disdon<s n="n"/></l><r>distribuo<s n="n"/></r></p></e>
+    <e r="LR"><p><l>disdon<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>distribua<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>disdon<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>distribua<s n="adj"/></r></p></e>
+    <e><p><l>disdon<s n="n"/><s n="der_aro"/><s n="n"/></l><r>distribuaro<s n="n"/></r></p></e>
     <e><p><l>Disenteri<s n="n"/></l><r>Disenterio<s n="n"/></r></p></e>
     <e><p><l>Disenteri<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Disenteria<s n="adj"/></r></p></e>
     <e><p><l>Disenteri<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Disenteria<s n="adj"/></r></p></e>
@@ -26035,6 +26043,10 @@
     <e><p><l>folklor<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>folklora<s n="adj"/></r></p></e>
     <e><p><l>folklor<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>folklora<s n="adj"/></r></p></e>
     <e><p><l>folklor<s n="n"/><s n="der_aro"/><s n="n"/></l><r>folkloraro<s n="n"/></r></p></e>
+    <e><p><l>folohospital<s n="n"/></l><r>frenezulejo<s n="n"/></r></p></e>
+    <e><p><l>folohospital<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>frenezuleja<s n="adj"/></r></p></e>
+    <e><p><l>folohospital<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>frenezuleja<s n="adj"/></r></p></e>
+    <e><p><l>folohospital<s n="n"/><s n="der_aro"/><s n="n"/></l><r>frenezulejaro<s n="n"/></r></p></e>
     <e><p><l>foment<s n="vblex"/></l><r>fomenti<s n="vblex"/></r></p></e>
     <e><p><l>foment<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>fomentanto<s n="n"/></r></p></e>
     <e><p><l>foment<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>fomentado<s n="n"/></r></p></e>
@@ -27414,12 +27426,12 @@
     <e><p><l>Fuentecantos<s n="np"/></l><r>Fuentecantos<s n="np"/><s n="loc"/></r></p></e>
     <e><p><l>Fuentelmonge<s n="np"/></l><r>Fuentelmonge<s n="np"/><s n="loc"/></r></p></e>
     <e><p><l>Fuentepinilla<s n="np"/></l><r>Fuentepinilla<s n="np"/><s n="loc"/></r></p></e>
-    <e r="LR"><p><l>fugant<s n="n"/></l><r>fuĝanto<s n="n"/></r></p></e>
-    <e r="LR"><p><l>fugant<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>fuĝanta<s n="adj"/></r></p></e>
-    <e r="LR"><p><l>fugant<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>fuĝanta<s n="adj"/></r></p></e>
-    <e r="LR"><p><l>fugant<s n="n"/><s n="der_aro"/><s n="n"/></l><r>fuĝantaro<s n="n"/></r></p></e>
+    <e><p><l>fugant<s n="n"/></l><r>fuĝanto<s n="n"/></r></p></e>
+    <e><p><l>fugant<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>fuĝanta<s n="adj"/></r></p></e>
+    <e><p><l>fugant<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>fuĝanta<s n="adj"/></r></p></e>
+    <e><p><l>fugant<s n="n"/><s n="der_aro"/><s n="n"/></l><r>fuĝantaro<s n="n"/></r></p></e>
     <e><p><l>fug<s n="vblex"/></l><r>fuĝi<s n="vblex"/></r></p></e>
-    <e><p><l>fug<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>fuĝanto<s n="n"/></r></p></e>
+    <e r="LR"><p><l>fug<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>fuĝanto<s n="n"/></r></p></e>
     <e><p><l>fug<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>fuĝado<s n="n"/></r></p></e>
     <e r="LR"><p><l>fug<s n="vblex"/><s n="der_past"/><s n="n"/></l><r>fuĝinto<s n="n"/></r></p></e>
     <e><p><l>fug<s n="vblex"/><s n="der_ppra"/><s n="adj"/></l><r>fuĝanta<s n="adj"/></r></p></e>
@@ -46884,6 +46896,10 @@
     <e><p><l>kunven<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>kunvena<s n="adj"/></r></p></e>
     <e><p><l>kunven<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>kunvena<s n="adj"/></r></p></e>
     <e><p><l>kunven<s n="n"/><s n="der_aro"/><s n="n"/></l><r>kunvenaro<s n="n"/></r></p></e>
+    <e><p><l>kunvok<s n="n"/></l><r>alvoko<s n="n"/></r></p></e>
+    <e><p><l>kunvok<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>alvoka<s n="adj"/></r></p></e>
+    <e><p><l>kunvok<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>alvoka<s n="adj"/></r></p></e>
+    <e><p><l>kunvok<s n="n"/><s n="der_aro"/><s n="n"/></l><r>alvokaro<s n="n"/></r></p></e>
     <e r="LR"><p><l>kupet<s n="n"/></l><r>kaliko<s n="n"/></r></p></e>
     <e r="LR"><p><l>kupet<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>kalika<s n="adj"/></r></p></e>
     <e r="LR"><p><l>kupet<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>kalika<s n="adj"/></r></p></e>
@@ -56305,7 +56321,7 @@
     <e><p><l>negativ<s n="adv"/></l><r>negative<s n="adv"/></r></p></e>
     <e><p><l>neglij<s n="vblex"/></l><r>neglekti<s n="vblex"/></r></p></e>
     <e><p><l>neglij<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>neglektanto<s n="n"/></r></p></e>
-    <e><p><l>neglij<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>neglektado<s n="n"/></r></p></e>
+    <e r="LR"><p><l>neglij<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>neglektado<s n="n"/></r></p></e>
     <e><p><l>neglij<s n="vblex"/><s n="der_past"/><s n="n"/></l><r>neglektinto<s n="n"/></r></p></e>
     <e><p><l>neglij<s n="vblex"/><s n="der_ppra"/><s n="adj"/></l><r>neglektanta<s n="adj"/></r></p></e>
     <e><p><l>neglij<s n="vblex"/><s n="der_pfut"/><s n="adj"/></l><r>neglektota<s n="adj"/></r></p></e>
@@ -56323,6 +56339,10 @@
     <e><p><l>neglije<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>negliĝa<s n="adj"/></r></p></e>
     <e><p><l>neglije<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>negliĝa<s n="adj"/></r></p></e>
     <e><p><l>neglije<s n="n"/><s n="der_aro"/><s n="n"/></l><r>negliĝaro<s n="n"/></r></p></e>
+    <e><p><l>neglij<s n="n"/></l><r>neglektado<s n="n"/></r></p></e>
+    <e><p><l>neglij<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>neglektada<s n="adj"/></r></p></e>
+    <e><p><l>neglij<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>neglektada<s n="adj"/></r></p></e>
+    <e><p><l>neglij<s n="n"/><s n="der_aro"/><s n="n"/></l><r>neglektadaro<s n="n"/></r></p></e>
     <e r="LR"><p><l>Negociad<s n="n"/></l><r>Traktado<s n="n"/></r></p></e>
     <e r="LR"><p><l>Negociad<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Traktada<s n="adj"/></r></p></e>
     <e r="LR"><p><l>Negociad<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Traktada<s n="adj"/></r></p></e>
@@ -57317,10 +57337,28 @@
     <e r="LR"><p><l>nominit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>nomumiteco<s n="n"/></r></p></e>
     <e><p><l>nomit<s n="adj"/></l><r>nomita<s n="adj"/></r></p></e>
     <e><p><l>nomit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>nomiteco<s n="n"/></r></p></e>
+    <e r="LR"><p><l>nomizad<s n="n"/></l><r>nomado<s n="n"/></r></p></e>
+    <e r="LR"><p><l>nomizad<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>nomada<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>nomizad<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>nomada<s n="adj"/></r></p></e>
+    <e r="LR"><p><l>nomizad<s n="n"/><s n="der_aro"/><s n="n"/></l><r>nomadaro<s n="n"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/></l><r>nomi<s n="vblex"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>nomanto<s n="n"/></r></p></e>
+    <e r="LR"><p><l>nomiz<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>nomado<s n="n"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_past"/><s n="n"/></l><r>nominto<s n="n"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_ppra"/><s n="adj"/></l><r>nomanta<s n="adj"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_pfut"/><s n="adj"/></l><r>nomota<s n="adj"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_ppas"/><s n="adj"/></l><r>nomi<s n="vblex"/><s n="pp"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_ppa"/><s n="adj"/></l><r>nomi<s n="vblex"/><s n="pp3"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_pprs"/><s n="adj"/></l><r>nomi<s n="vbtr"/><s n="ppres"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_onta"/><s n="adj"/></l><r>nomi<s n="vblex"/><s n="pp2"/></r></p></e>
+    <e r="LR"><p><l>nomiz<s n="vblex"/><s n="der_esar"/></l><r>nomi<s n="vbtr"/><s n="der_esar"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>nomi<s n="vblex"/><s n="ger"/></r></p></e>
+    <e><p><l>nomiz<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>nomi<s n="vblex"/><s n="gerpast"/></r></p></e>
     <e r="LR"><p><l>nomizit<s n="adj"/></l><r>nomita<s n="adj"/></r></p></e>
-    <e><p><l>nomizit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>nomiteco<s n="n"/></r></p></e>
+    <e r="LR"><p><l>nomizit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>nomiteco<s n="n"/></r></p></e>
     <e r="LR"><p><l>nomizita<s n="adj"/></l><r>nomita<s n="adj"/></r></p></e>
     <e><p><l>nomizita<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>nomiteco<s n="n"/></r></p></e>
+    <e><p><l>nomizit<s n="adv"/></l><r>nomite<s n="adv"/></r></p></e>
     <e><p><l>Nom<s n="n"/></l><r>Nomo<s n="n"/></r></p></e>
     <e r="LR"><p><l>Nom<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Noma<s n="adj"/></r></p></e>
     <e r="LR"><p><l>Nom<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Noma<s n="adj"/></r></p></e>
@@ -57458,6 +57496,21 @@
     <e r="LR"><p><l>normal<s n="adj"/></l><r>norma<s n="adj"/></r></p></e>
     <e r="LR"><p><l>normal<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>normeco<s n="n"/></r></p></e>
     <e><p><l>normal<s n="adv"/></l><r>normale<s n="adv"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/></l><r>normigi<s n="vblex"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>normiganto<s n="n"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>normigado<s n="n"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_past"/><s n="n"/></l><r>normiginto<s n="n"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_ppra"/><s n="adj"/></l><r>normiganta<s n="adj"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_pfut"/><s n="adj"/></l><r>normigota<s n="adj"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_ppas"/><s n="adj"/></l><r>normigi<s n="vblex"/><s n="pp"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_ppa"/><s n="adj"/></l><r>normigi<s n="vblex"/><s n="pp3"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_pprs"/><s n="adj"/></l><r>normigi<s n="vbtr"/><s n="ppres"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_onta"/><s n="adj"/></l><r>normigi<s n="vblex"/><s n="pp2"/></r></p></e>
+    <e r="LR"><p><l>normalig<s n="vblex"/><s n="der_esar"/></l><r>normigi<s n="vbtr"/><s n="der_esar"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>normigi<s n="vblex"/><s n="ger"/></r></p></e>
+    <e><p><l>normalig<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>normigi<s n="vblex"/><s n="gerpast"/></r></p></e>
+    <e><p><l>normaligit<s n="adj"/></l><r>normigita<s n="adj"/></r></p></e>
+    <e><p><l>normaligit<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>normigiteco<s n="n"/></r></p></e>
     <e><p><l>Norman<s n="n"/></l><r>Norman<s n="n"/></r></p></e>
     <e><p><l>Norman<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Normana<s n="adj"/></r></p></e>
     <e><p><l>Norman<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Normana<s n="adj"/></r></p></e>
@@ -62520,6 +62573,10 @@
     <e r="LR"><p><l>personal<s n="adj"/></l><r>persona<s n="adj"/></r></p></e>
     <e r="LR"><p><l>personal<s n="adj"/><s n="der_qual"/><s n="n"/></l><r>personeco<s n="n"/></r></p></e>
     <e><p><l>Personala komputer<s n="n"/></l><r>Persona komputilo<s n="n"/></r></p></e>
+    <e><p><l>personalig<s n="n"/></l><r>personigo<s n="n"/></r></p></e>
+    <e><p><l>personalig<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>personiga<s n="adj"/></r></p></e>
+    <e><p><l>personalig<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>personiga<s n="adj"/></r></p></e>
+    <e><p><l>personalig<s n="n"/><s n="der_aro"/><s n="n"/></l><r>personigaro<s n="n"/></r></p></e>
     <e r="LR"><p><l>personar<s n="n"/></l><r>personaro<s n="n"/></r></p></e>
     <e r="LR"><p><l>personar<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>personara<s n="adj"/></r></p></e>
     <e r="LR"><p><l>personar<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>personara<s n="adj"/></r></p></e>
@@ -62537,7 +62594,7 @@
     <e><p><l>Personigur<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Personiga<s n="adj"/></r></p></e>
     <e><p><l>Personigur<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Personiga<s n="adj"/></r></p></e>
     <e><p><l>Personigur<s n="n"/><s n="der_aro"/><s n="n"/></l><r>Personigaro<s n="n"/></r></p></e>
-    <e><p><l>personigur<s n="n"/></l><r>personigo<s n="n"/></r></p></e>
+    <e r="LR"><p><l>personigur<s n="n"/></l><r>personigo<s n="n"/></r></p></e>
     <e><p><l>personigur<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>personiga<s n="adj"/></r></p></e>
     <e><p><l>personigur<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>personiga<s n="adj"/></r></p></e>
     <e><p><l>personigur<s n="n"/><s n="der_aro"/><s n="n"/></l><r>personigaro<s n="n"/></r></p></e>
@@ -62851,7 +62908,7 @@
     <e><p><l>pich<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>kaca<s n="adj"/></r></p></e>
     <e><p><l>pich<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>kaca<s n="adj"/></r></p></e>
     <e><p><l>pich<s n="n"/><s n="der_aro"/><s n="n"/></l><r>kacaro<s n="n"/></r></p></e>
-    <e><p><l>Pick-up<s n="n"/></l><r>kamioneto<s n="n"/></r></p></e>
+    <e r="LR"><p><l>Pick-up<s n="n"/></l><r>kamioneto<s n="n"/></r></p></e>
     <e><p><l>Pick-up<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>kamioneta<s n="adj"/></r></p></e>
     <e><p><l>Pick-up<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>kamioneta<s n="adj"/></r></p></e>
     <e><p><l>Pick-up<s n="n"/><s n="der_aro"/><s n="n"/></l><r>kamionetaro<s n="n"/></r></p></e>
@@ -71955,6 +72012,19 @@
     <e><p><l>riacend<s n="vblex"/><s n="der_onta"/><s n="adj"/></l><r>rebruligi<s n="vblex"/><s n="pp2"/></r></p></e>
     <e><p><l>riacend<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>rebruligi<s n="vblex"/><s n="ger"/></r></p></e>
     <e><p><l>riacend<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>rebruligi<s n="vblex"/><s n="gerpast"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/></l><r>reakcepti<s n="vbtr"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>reakceptanto<s n="n"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>reakceptado<s n="n"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_past"/><s n="n"/></l><r>reakceptinto<s n="n"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_ppra"/><s n="adj"/></l><r>reakceptanta<s n="adj"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_pfut"/><s n="adj"/></l><r>reakceptota<s n="adj"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_ppas"/><s n="adj"/></l><r>reakcepti<s n="vblex"/><s n="pp"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_ppa"/><s n="adj"/></l><r>reakcepti<s n="vblex"/><s n="pp3"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_pprs"/><s n="adj"/></l><r>reakcepti<s n="vbtr"/><s n="ppres"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_onta"/><s n="adj"/></l><r>reakcepti<s n="vblex"/><s n="pp2"/></r></p></e>
+    <e r="LR"><p><l>riadmis<s n="vblex"/><s n="der_esar"/></l><r>reakcepti<s n="vbtr"/><s n="der_esar"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>reakcepti<s n="vblex"/><s n="ger"/></r></p></e>
+    <e><p><l>riadmis<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>reakcepti<s n="vblex"/><s n="gerpast"/></r></p></e>
     <e><p><l>riag<s n="vblex"/></l><r>refari<s n="vblex"/></r></p></e>
     <e><p><l>riag<s n="vblex"/><s n="der_pres"/><s n="n"/></l><r>refaranto<s n="n"/></r></p></e>
     <e><p><l>riag<s n="vblex"/><s n="der_act"/><s n="n"/></l><r>refarado<s n="n"/></r></p></e>
@@ -72309,6 +72379,10 @@
     <e r="LR"><p><l>rimemor<s n="vblex"/><s n="der_esar"/></l><r>memori<s n="vbtr"/><s n="der_esar"/></r></p></e>
     <e><p><l>rimemor<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>memori<s n="vblex"/><s n="ger"/></r></p></e>
     <e><p><l>rimemor<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>memori<s n="vblex"/><s n="gerpast"/></r></p></e>
+    <e><p><l>rimemor<s n="n"/></l><r>rememoro<s n="n"/></r></p></e>
+    <e><p><l>rimemor<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>rememora<s n="adj"/></r></p></e>
+    <e><p><l>rimemor<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>rememora<s n="adj"/></r></p></e>
+    <e><p><l>rimemor<s n="n"/><s n="der_aro"/><s n="n"/></l><r>rememoraro<s n="n"/></r></p></e>
     <e><p><l>rimen<s n="n"/></l><r>rimeno<s n="n"/></r></p></e>
     <e><p><l>rimen<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>rimena<s n="adj"/></r></p></e>
     <e><p><l>rimen<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>rimena<s n="adj"/></r></p></e>
@@ -76841,6 +76915,7 @@
     <e r="LR"><p><l>sivag<s n="vblex"/><s n="der_esar"/></l><r>kribri<s n="vbtr"/><s n="der_esar"/></r></p></e>
     <e><p><l>sivag<s n="vblex"/><s n="der_ante"/><s n="adv"/></l><r>kribri<s n="vblex"/><s n="ger"/></r></p></e>
     <e><p><l>sivag<s n="vblex"/><s n="der_inte"/><s n="adv"/></l><r>kribri<s n="vblex"/><s n="gerpast"/></r></p></e>
+    <e><p><l>sive<s n="cnjcoo"/></l><r>ĉu<s n="cnjsub"/></r></p></e>
     <e><p><l>Siv<s n="n"/></l><r>Kribrilo<s n="n"/></r></p></e>
     <e><p><l>Siv<s n="n"/><s n="der_ala"/><s n="adj"/></l><r>Kribrila<s n="adj"/></r></p></e>
     <e><p><l>Siv<s n="n"/><s n="der_oz"/><s n="adj"/></l><r>Kribrila<s n="adj"/></r></p></e>
@@ -93210,6 +93285,7 @@
     <e r="RL"><p><l>televizion<s n="n"/></l><r>televizio<s n="n"/></r></p></e>
     <e r="RL"><p><l>teplic<s n="n"/></l><r>oranĝerio<s n="n"/></r></p></e>
     <e r="RL"><p><l>terciar<s n="adj"/></l><r>triaranga<s n="adj"/></r></p></e>
+    <e r="RL"><p><l>termin<s n="n"/></l><r>limŝtono<s n="n"/></r></p></e>
     <e r="RL"><p><l>term<s n="n"/></l><r>banloko<s n="n"/></r></p></e>
     <e r="RL"><p><l>term<s n="n"/></l><r>termobanejo<s n="n"/></r></p></e>
     <e r="RL"><p><l>ter<s n="n"/></l><r>terglobo<s n="n"/></r></p></e>
